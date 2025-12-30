@@ -1,0 +1,58 @@
+:root {
+    --bg-black: #1a1a1a;
+    --bg-dark: #222222;
+    --border-gray: #333;
+    --green-action: #2ecc71;
+    --text-gray: #bbb;
+    --red-active: #e74c3c;
+    --blue-server: #3498db;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: var(--bg-black); color: white; height: 100vh; overflow: hidden; }
+.container { display: flex; height: 100vh; }
+
+/* SIDEBAR */
+.sidebar { width: 150px; background: #151515; display: flex; flex-direction: column; align-items: center; padding: 15px 0; border-right: 1px solid var(--border-gray); }
+.logo { font-weight: bold; margin-bottom: 30px; font-size: 24px; }
+.side-actions { display: flex; flex-direction: column; gap: 15px; width: 100%; align-items: center; }
+.btn-side { width: 130px; height: 40px; background: transparent; border: 1px solid var(--green-action); color: white; border-radius: 4px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 11px; font-weight: bold; }
+.sidebar.blue-theme { border-right-color: var(--blue-server); }
+.sidebar.blue-theme .btn-side { border-color: var(--blue-server); }
+.version { margin-top: auto; font-size: 12px; color: #555; padding-bottom: 15px; }
+
+/* TOPBAR: O SEGREDO DO ALINHAMENTO */
+.main-content { flex: 1; display: flex; flex-direction: column; }
+.top-bar { height: 60px; display: flex; align-items: center; padding: 0 20px; border-bottom: 1px solid var(--border-gray); position: relative; justify-content: center; }
+
+.search-area { display: flex; background: #111; border: 1px solid var(--border-gray); border-radius: 4px; width: 400px; z-index: 1; }
+.search-area input { background: transparent; border: none; color: white; padding: 8px; flex: 1; outline: none; }
+.search-icon-btn { background: #222; border: none; color: white; padding: 0 10px; cursor: pointer; }
+
+/* Usuário fixo na direita sem ser empurrado */
+.user-area { position: absolute; right: 20px; display: flex; align-items: center; gap: 15px; }
+.btn-manage { background: transparent; border: 1px solid var(--green-action); color: var(--green-action); padding: 5px 10px; border-radius: 4px; cursor: pointer; font-size: 10px; }
+.avatar { width: 35px; height: 35px; background: white; color: black; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+.user-text { font-size: 11px; line-height: 1.2; }
+
+/* TABS E CARDS */
+.tabs-nav { padding: 10px 20px; display: flex; gap: 5px; }
+.tab { background: #333; border: none; color: var(--text-gray); padding: 8px 15px; border-radius: 3px; cursor: pointer; }
+.tab.active { background: #1a1a1a; border-top: 2px solid var(--red-active); color: white; }
+
+.data-section { display: flex; padding: 20px; gap: 20px; flex: 1; }
+.content-wrapper { display: none; width: 100%; gap: 20px; }
+.content-wrapper.active { display: flex; }
+
+.card-info { width: 380px; background: var(--bg-dark); border: 1px solid var(--border-gray); padding: 20px; border-radius: 4px; font-size: 14px; line-height: 1.8; overflow-y: auto; }
+.card-info hr { border: 0; border-top: 1px solid #333; margin: 15px 0; }
+.card-display { flex: 1; background: var(--bg-dark); border: 1px solid var(--border-gray); border-radius: 4px; padding: 20px; position: relative; }
+
+/* SERVIDORES */
+.display-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-bottom: 1px solid #333; padding-bottom: 10px; }
+.btn-save-text { background: var(--green-action); color: white; border: none; padding: 6px 12px; border-radius: 4px; font-weight: bold; cursor: pointer; }
+.btn-edit-text { background: #444; color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; }
+.server-item { background: #1a1a1a; border: 1px solid #333; padding: 12px; border-radius: 6px; margin-bottom: 12px; }
+.server-header { display: flex; justify-content: space-between; align-items: center; }
+.mini-btn { background: #333; border: 1px solid #444; color: white; padding: 4px 6px; border-radius: 4px; cursor: pointer; }
+.btn-info-balloon { position: absolute; top: 10px; right: 10px; background: #333; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-size: 11px; }

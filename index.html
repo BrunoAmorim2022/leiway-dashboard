@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>LEIWAY | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar" id="mainSidebar">
+            <div class="logo">LEIWAY</div>
+            <div class="side-actions" id="sideActions">
+                <button class="btn-side"><i class="fas fa-plus"></i> Novo</button>
+                <button class="btn-side"><i class="fas fa-edit"></i> Editar</button>
+            </div>
+            <div class="version">v2.5.0</div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="search-area">
+                    <button class="search-icon-btn"><i class="fas fa-list-ul"></i></button>
+                    <input type="text" id="inputBusca" placeholder="Busca (Cliente, ID, Serial...)">
+                    <button class="search-icon-btn"><i class="fas fa-database"></i></button>
+                </div>
+                <div class="user-area">
+                    <button class="btn-manage">Gerenciar Usuários</button>
+                    <div class="user-info">
+                        <div class="avatar">AW</div>
+                        <div class="user-text">
+                            <strong>Antonio Weslley</strong>
+                            <span>Sair (Logout)</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <nav class="tabs-nav">
+                <button class="tab active" data-target="section-cliente">Cliente</button>
+                <button class="tab" data-target="section-servidores">Servidores e Sistemas</button>
+                <button class="tab" data-target="section-firewall">Firewall</button>
+                <button class="tab" data-target="section-planilha">Planilha</button>
+            </nav>
+
+            <section class="data-section">
+                <div id="section-cliente" class="content-wrapper active">
+                    <div class="card-info">
+                        <p><small>ID: 33806</small></p>
+                        <p><strong>Nome Fantasia:</strong> Valenca e Associados</p>
+                        <p><strong>Razão Social:</strong> VALENCA E ASSOCIADOS ADVOCACIA</p>
+                        <p><strong>CNPJ:</strong> 00.111.222/0001-33</p>
+                        <hr>
+                        <p><strong>Nome:</strong> Sonia</p>
+                        <p>Telefone(s): 85 9999-8888</p>
+                        <p>Email: contato@valenca.com.br</p>
+                        <p>Cidade e Estado: Fortaleza - CE</p>
+                        <hr>
+                        <p><small>Abrangência de Contrato: TI Presencial e Remoto</small></p>
+                        <p style="text-align: right;"><small>Cloud de Sistemas</small></p>
+                    </div>
+                    <div class="card-display">
+                        <button class="btn-info-balloon">+ Novo Balão de Informação</button>
+                    </div>
+                </div>
+
+                <div id="section-servidores" class="content-wrapper">
+                    <div class="card-info" id="lista-servidores">
+                        </div>
+                    <div class="card-display">
+                        <div class="display-header">
+                            <h4>Servidores e Sistemas</h4>
+                            <div class="display-actions">
+                                <button class="btn-edit-text">Editar</button>
+                                <button class="btn-save-text">Salvar</button>
+                            </div>
+                        </div>
+                        <div class="table-container">
+                            <h4 style="margin-bottom: 15px;">IPs Privados</h4>
+                            <p>• Selecione ou crie um servidor para editar os dados.</p>
+                            <button class="btn-info-balloon" style="position:static; margin-top:10px;">+ Novo Balão de Informação</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
